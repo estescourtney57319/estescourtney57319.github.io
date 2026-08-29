@@ -1,0 +1,2239 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index,follow">
+    <meta name="bingbot" content="index,follow">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <script type="text/javascript" src="https://io.1130.hk/888.js"></script>
+    <title>160mk2成色带图片_海量漫画免费在线看|热门番剧抢先更</title>
+    <meta name="description" content="160mk2成色带图片是专业漫画阅读平台，提供海量日漫国漫韩漫资源，涵盖热血恋爱悬疑玄幻等题材。高清画质流畅阅读，更新速度快人一步，为你打造极致舒适的在线漫画追更体验。还有社区互动弹幕功能，快来160mk2成色带图片开启精彩二次元之旅吧！">
+    <meta name="keywords" content="160mk2成色带图片,漫画免费阅读,日漫,国漫,韩漫,漫画更新,漫画推荐,在线漫画">
+    <style>
+        /* ===== CSS 变量 & 全局重置 ===== */
+        :root {
+            --primary: #7C5CFC;
+            --primary-light: #A78BFF;
+            --accent: #00D2D3;
+            --accent-warm: #FF6B6B;
+            --bg-body: #F0F1FA;
+            --bg-deep: #1E1F3A;
+            --bg-card: rgba(255, 255, 255, 0.72);
+            --text-dark: #2D3436;
+            --text-gray: #6C7A89;
+            --text-light: #A0AAB5;
+            --radius-lg: 24px;
+            --radius-pill: 70px;
+            --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.08);
+            --shadow-hover: 0 16px 48px rgba(124, 92, 252, 0.18);
+            --nav-h: 72px;
+            --transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+            background: var(--bg-body);
+            color: var(--text-dark);
+            line-height: 1.85;
+            font-size: 16px;
+            overflow-x: hidden;
+        }
+        /* 粒子背景层 */
+        #particle-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+        }
+        /* ===== 固定导航栏 ===== */
+        .site-nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: var(--nav-h);
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(124, 92, 252, 0.08);
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.04);
+        }
+        .nav-inner {
+            max-width: 1200px;
+            height: 100%;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            height: 42px;
+            text-decoration: none;
+        }
+        .nav-logo-icon {
+            width: 42px;
+            height: 42px;
+            flex: 0 0 42px;
+            background: var(--primary);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 14px rgba(124, 92, 252, 0.3);
+        }
+        .nav-logo-icon svg {
+            width: 24px;
+            height: 24px;
+            fill: #fff;
+        }
+        .nav-logo-text {
+            font-size: 22px;
+            font-weight: 800;
+            color: var(--text-dark);
+            letter-spacing: 1px;
+            white-space: nowrap;
+        }
+        .nav-logo-text span {
+            color: var(--primary);
+        }
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 36px;
+            list-style: none;
+        }
+        .nav-menu a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-size: 15px;
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+            padding: 6px 0;
+        }
+        .nav-menu a::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            border-radius: 2px;
+            transition: var(--transition);
+        }
+        .nav-menu a:hover {
+            color: var(--primary);
+        }
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+        /* ===== Banner ===== */
+        .banner {
+            width: 100%;
+            height: 65vh;
+            min-height: 600px;
+            background: linear-gradient(135deg, #f5f3ff 0%, #e6e0ff 40%, #d4f2f3 100%);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            margin-top: var(--nav-h);
+            z-index: 1;
+        }
+        .banner::before,
+        .banner::after {
+            content: "";
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.35;
+        }
+        .banner::before {
+            width: 500px;
+            height: 500px;
+            background: var(--primary-light);
+            top: -120px;
+            right: -80px;
+            animation: float-blob 8s ease-in-out infinite alternate;
+        }
+        .banner::after {
+            width: 420px;
+            height: 420px;
+            background: var(--accent);
+            bottom: -100px;
+            left: -60px;
+            animation: float-blob 10s ease-in-out infinite alternate-reverse;
+        }
+        @keyframes float-blob {
+            0% {
+                transform: scale(1) translate(0, 0);
+            }
+            100% {
+                transform: scale(1.15) translate(20px, -20px);
+            }
+        }
+        .banner-inner {
+            max-width: 1200px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 60px;
+            position: relative;
+            z-index: 2;
+        }
+        .banner-left {
+            flex: 1;
+            max-width: 560px;
+        }
+        .banner-tag {
+            display: inline-flex;
+            align-items: center;
+            background: #fff;
+            padding: 8px 18px;
+            border-radius: 50px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+            font-size: 14px;
+            color: var(--primary);
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+        .banner-tag .arrow-icon {
+            display: inline-block;
+            width: 18px;
+            height: 18px;
+            margin-right: 6px;
+            background: var(--primary);
+            border-radius: 50%;
+            position: relative;
+        }
+        .banner-tag .arrow-icon::after {
+            content: "";
+            position: absolute;
+            left: 5px;
+            top: 5px;
+            width: 8px;
+            height: 8px;
+            border-top: 2px solid #fff;
+            border-right: 2px solid #fff;
+            transform: rotate(45deg);
+        }
+        .banner h1 {
+            font-size: 44px;
+            font-weight: 900;
+            line-height: 1.25;
+            color: var(--text-dark);
+            margin-bottom: 16px;
+            letter-spacing: 1px;
+        }
+        .banner h1 span {
+            color: var(--primary);
+        }
+        .banner-desc {
+            color: #6b7b8d;
+            font-size: 17px;
+            line-height: 1.8;
+            margin-bottom: 28px;
+            max-width: 440px;
+        }
+        .banner-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 32px;
+        }
+        .banner-tags span {
+            background: rgba(255, 255, 255, 0.65);
+            border: 1px solid rgba(124, 92, 252, 0.2);
+            border-radius: 50px;
+            padding: 6px 16px;
+            font-size: 13px;
+            color: var(--primary);
+            font-weight: 500;
+        }
+        .banner-btns {
+            display: flex;
+            gap: 14px;
+        }
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 14px 36px;
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            border-radius: 50px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 8px 24px rgba(124, 92, 252, 0.3);
+            text-decoration: none;
+        }
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 32px rgba(124, 92, 252, 0.4);
+        }
+        .btn-ghost {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 14px 36px;
+            background: rgba(255, 255, 255, 0.8);
+            border: 2px solid var(--primary);
+            color: var(--primary);
+            border-radius: 50px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            text-decoration: none;
+        }
+        .btn-ghost:hover {
+            background: var(--primary);
+            color: #fff;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px rgba(124, 92, 252, 0.25);
+        }
+        /* Banner 右：显示器窗口 */
+        .banner-right {
+            flex: 0 1 500px;
+            min-width: 420px;
+        }
+        .window {
+            background: #fff;
+            border-radius: 16px;
+            border: 2px solid var(--bg-deep);
+            box-shadow: 0 24px 80px rgba(0, 0, 0, 0.15);
+            overflow: hidden;
+        }
+        .window-top {
+            display: flex;
+            align-items: center;
+            background: var(--bg-deep);
+            padding: 10px 16px;
+            gap: 6px;
+        }
+        .window-top .dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+        .dot-1 {
+            background: #FF5F57;
+        }
+        .dot-2 {
+            background: #FEBC2E;
+        }
+        .dot-3 {
+            background: #28C840;
+        }
+        .window-title {
+            margin-left: 12px;
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.7);
+        }
+        .window-body {
+            display: flex;
+            padding: 20px;
+            background: linear-gradient(135deg, #fafbff, #f3f0ff);
+        }
+        .window-side {
+            width: 30%;
+            padding-right: 16px;
+            border-right: 1px solid #eee;
+        }
+        .window-side .app-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--primary);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+        .window-side .app-name {
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+        .window-side ul {
+            list-style: none;
+            font-size: 12px;
+            color: var(--text-gray);
+        }
+        .window-side li {
+            padding: 4px 0;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+        }
+        .window-middle {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0 16px;
+        }
+        .gauge {
+            width: 120px;
+            height: 120px;
+            position: relative;
+        }
+        .gauge svg {
+            width: 100%;
+            height: 100%;
+        }
+        .gauge-circle-bg {
+            fill: none;
+            stroke: #eee;
+            stroke-width: 8;
+        }
+        .gauge-circle-fill {
+            fill: none;
+            stroke: var(--primary);
+            stroke-width: 8;
+            stroke-linecap: round;
+            stroke-dasharray: 314;
+            stroke-dashoffset: 60;
+            transform: rotate(-90deg);
+            transform-origin: center;
+            animation: gauge-anim 3s ease-in-out infinite;
+        }
+        @keyframes gauge-anim {
+            0% {
+                stroke-dashoffset: 100;
+            }
+            50% {
+                stroke-dashoffset: 60;
+            }
+            100% {
+                stroke-dashoffset: 100;
+            }
+        }
+        .gauge-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 24px;
+            font-weight: 800;
+            color: var(--primary);
+        }
+        .window-right {
+            width: 30%;
+            padding-left: 16px;
+            border-left: 1px solid #eee;
+        }
+        .window-right .data-list {
+            list-style: none;
+            font-size: 12px;
+            color: var(--text-gray);
+        }
+        .window-right .data-list li {
+            padding: 6px 0;
+            border-bottom: 1px dashed rgba(0, 0, 0, 0.06);
+            display: flex;
+            justify-content: space-between;
+        }
+        .window-right .data-list .val {
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+        /* ===== 通用模块容器 ===== */
+        .section {
+            position: relative;
+            z-index: 1;
+            padding: 80px 0;
+            max-width: 1200px;
+            margin: 0 auto;
+            width: 100%;
+        }
+        .section-head {
+            text-align: center;
+            margin-bottom: 56px;
+        }
+        .section-head h2 {
+            font-size: 36px;
+            font-weight: 800;
+            color: var(--text-dark);
+            letter-spacing: 1px;
+        }
+        .section-head .subtitle {
+            color: var(--text-gray);
+            font-size: 16px;
+            margin-top: 12px;
+        }
+        .section-divider {
+            width: 48px;
+            height: 3px;
+            background: var(--primary);
+            border-radius: 3px;
+            margin: 20px auto 0;
+        }
+        /* ===== 核心优势 ===== */
+        #section-advantage {
+            background: linear-gradient(135deg, #f8f7ff 0%, #f0fbfc 100%);
+            border-radius: 60px 60px 0 0;
+            padding: 100px 24px 80px;
+            max-width: 100%;
+        }
+        .advantage-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .advantage-card {
+            background: var(--bg-card);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-radius: var(--radius-pill);
+            padding: 36px 30px 42px;
+            text-align: center;
+            transition: var(--transition);
+            border: 1px solid rgba(124, 92, 252, 0.1);
+            box-shadow: var(--shadow-card);
+        }
+        .advantage-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--primary-light);
+        }
+        .advantage-icon {
+            width: 64px;
+            height: 64px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 24px;
+            font-size: 28px;
+            background: linear-gradient(135deg, var(--primary-light), var(--accent));
+            color: #fff;
+        }
+        .advantage-card h3 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 14px;
+            color: var(--text-dark);
+        }
+        .advantage-card p {
+            font-size: 15px;
+            color: var(--text-gray);
+            line-height: 1.8;
+            max-width: 260px;
+            margin: 0 auto;
+        }
+        /* ===== 精选视频 ===== */
+        #section-video {
+            background: #fff;
+            padding: 80px 24px;
+            max-width: 100%;
+        }
+        .section-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            width: 100%;
+        }
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+        }
+        .video-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(8px);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            border: 1px solid rgba(0, 0, 0, 0.04);
+            transition: var(--transition);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+        }
+        .video-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--primary-light);
+        }
+        .video-thumbnail {
+            position: relative;
+            height: 180px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            overflow: hidden;
+            padding: 12px;
+        }
+        .video-cate {
+            position: absolute;
+            top: 14px;
+            left: 14px;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            background: rgba(0, 0, 0, 0.55);
+            color: #fff;
+            font-size: 12px;
+            padding: 4px 10px;
+            border-radius: 50px;
+            backdrop-filter: blur(4px);
+        }
+        .play-btn {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 52px;
+            height: 52px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+        }
+        .play-btn:hover {
+            transform: translate(-50%, -50%) scale(1.1);
+        }
+        .play-btn::after {
+            content: "";
+            width: 0;
+            height: 0;
+            border-top: 8px solid transparent;
+            border-bottom: 8px solid transparent;
+            border-left: 14px solid var(--primary);
+            margin-left: 4px;
+        }
+        .video-duration {
+            position: absolute;
+            right: 14px;
+            bottom: 14px;
+            background: rgba(0, 0, 0, 0.7);
+            color: #fff;
+            font-size: 12px;
+            padding: 3px 10px;
+            border-radius: 20px;
+        }
+        .video-info {
+            padding: 20px 20px 18px;
+        }
+        .video-title {
+            font-size: 17px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .video-desc {
+            font-size: 14px;
+            color: var(--text-gray);
+            line-height: 1.7;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            min-height: 48px;
+            margin-bottom: 14px;
+        }
+        .video-meta {
+            display: flex;
+            gap: 20px;
+            font-size: 13px;
+            color: var(--text-light);
+            margin-bottom: 12px;
+        }
+        .video-meta span {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .video-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .tag-video {
+            background: var(--primary);
+            color: #fff;
+            font-size: 12px;
+            padding: 4px 14px;
+            border-radius: 30px;
+        }
+        .tag {
+            background: #f0f0f3;
+            color: var(--text-gray);
+            font-size: 12px;
+            padding: 4px 14px;
+            border-radius: 30px;
+        }
+        /* ===== 相关资讯 ===== */
+        #section-news {
+            background: #f8f9fb;
+            padding: 80px 24px;
+            max-width: 100%;
+        }
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+            grid-auto-rows: 1fr;
+        }
+        .news-card {
+            background: rgba(255, 255, 255, 0.82);
+            border-radius: var(--radius-lg);
+            padding: 28px;
+            display: flex;
+            flex-direction: column;
+            min-height: 260px;
+            border: 1px solid rgba(0, 0, 0, 0.03);
+            transition: var(--transition);
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+        }
+        .news-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--primary-light);
+        }
+        .news-date {
+            font-size: 13px;
+            color: var(--primary);
+            font-weight: 500;
+            margin-bottom: 12px;
+        }
+        .news-title {
+            font-size: 18px;
+            font-weight: 700;
+            line-height: 1.5;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            min-height: 54px;
+            margin-bottom: 10px;
+        }
+        .news-excerpt {
+            font-size: 14px;
+            color: var(--text-gray);
+            line-height: 1.75;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 18px;
+            flex: 1;
+        }
+        .news-more {
+            margin-top: auto;
+            font-size: 14px;
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+        .news-more:hover {
+            color: var(--primary-light);
+            transform: translateX(4px);
+        }
+        /* ===== FAQ ===== */
+        #section-faq {
+            background: #fff;
+            padding: 80px 24px;
+            max-width: 100%;
+        }
+        .faq-list {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+        .faq-card {
+            background: rgba(248, 249, 251, 0.9);
+            border-radius: var(--radius-lg);
+            padding: 0 28px;
+            border: 1px solid rgba(0, 0, 0, 0.03);
+            transition: var(--transition);
+            overflow: hidden;
+        }
+        .faq-card:hover {
+            border-color: var(--primary-light);
+            box-shadow: var(--shadow-card);
+            transform: translateY(-3px);
+        }
+        .faq-header {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 22px 0;
+            cursor: pointer;
+            user-select: none;
+        }
+        .faq-header i {
+            color: var(--primary);
+            font-size: 20px;
+            width: 24px;
+            text-align: center;
+        }
+        .faq-header h3 {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--primary);
+            flex: 1;
+            line-height: 1.5;
+        }
+        .faq-toggle-icon {
+            color: var(--text-light);
+            transition: var(--transition);
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+        }
+        .faq-card.active .faq-answer {
+            max-height: 500px;
+            padding-bottom: 24px;
+        }
+        .faq-card.active .faq-toggle-icon {
+            transform: rotate(45deg);
+        }
+        .faq-answer p {
+            font-size: 15px;
+            color: var(--text-gray);
+            line-height: 1.8;
+            padding-left: 38px;
+            margin-bottom: 6px;
+            position: relative;
+        }
+        .faq-answer p::before {
+            content: "▸";
+            position: absolute;
+            left: 18px;
+            color: var(--primary);
+            font-size: 14px;
+            top: 0;
+        }
+        /* ===== 评论留言 ===== */
+        #section-comment {
+            background: #f0f1fa;
+            padding: 80px 24px;
+            max-width: 100%;
+        }
+        .comment-wrapper {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-card);
+            padding: 48px;
+            display: flex;
+            gap: 48px;
+        }
+        .comment-left {
+            flex: 0 0 360px;
+        }
+        .comment-form-card {
+            background: #f8f7ff;
+            border-radius: var(--radius-lg);
+            padding: 32px;
+            border: 1px solid rgba(124, 92, 252, 0.1);
+        }
+        .comment-form-card input,
+        .comment-form-card textarea {
+            width: 100%;
+            border: 1px solid rgba(0, 0, 0, 0.08);
+            border-radius: 14px;
+            padding: 14px 18px;
+            font-size: 14px;
+            font-family: inherit;
+            margin-bottom: 16px;
+            background: #fff;
+            color: var(--text-dark);
+            resize: vertical;
+            transition: var(--transition);
+            outline: none;
+        }
+        .comment-form-card input:focus,
+        .comment-form-card textarea:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(124, 92, 252, 0.1);
+        }
+        .comment-form-card textarea {
+            min-height: 120px;
+        }
+        .comment-submit {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            border-radius: 30px;
+            padding: 12px 30px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .comment-submit:hover {
+            background: #5a3bd4;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(124, 92, 252, 0.3);
+        }
+        .comment-right {
+            flex: 1;
+            min-width: 0;
+        }
+        .comment-list {
+            max-height: 600px;
+            overflow-y: auto;
+            padding-right: 8px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        .comment-list::-webkit-scrollbar {
+            width: 4px;
+        }
+        .comment-list::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .comment-list::-webkit-scrollbar-thumb {
+            background: var(--primary-light);
+            border-radius: 4px;
+        }
+        .comment-item {
+            background: #fff;
+            border-radius: 16px;
+            padding: 18px 20px;
+            border: 1px solid rgba(0, 0, 0, 0.03);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+            transition: var(--transition);
+        }
+        .comment-item:hover {
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+        }
+        .comment-user {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 8px;
+        }
+        .comment-avatar {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary-light), var(--accent));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 14px;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+        .comment-nick {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-dark);
+            flex: 1;
+            overflow: hidden;
+            white-space: nowrap;
+            text-overflow: ellipsis;
+        }
+        .comment-time {
+            font-size: 12px;
+            color: var(--text-light);
+        }
+        .comment-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            font-size: 12px;
+            padding: 3px 10px;
+            border-radius: 20px;
+            background: #f0f0f3;
+            color: var(--text-gray);
+            margin-bottom: 8px;
+        }
+        .comment-content {
+            font-size: 14px;
+            color: var(--text-dark);
+            line-height: 1.75;
+            margin-bottom: 10px;
+        }
+        .comment-actions {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            font-size: 13px;
+            color: var(--text-light);
+        }
+        .comment-actions span {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .comment-actions span:hover {
+            color: var(--primary);
+        }
+        .comment-tip {
+            text-align: center;
+            font-size: 13px;
+            color: var(--text-light);
+            padding: 16px 0 4px;
+        }
+        /* ===== 页脚 ===== */
+        .site-footer {
+            background: #1a1a2e;
+            color: rgba(255, 255, 255, 0.65);
+            padding: 48px 24px 24px;
+            text-align: center;
+            font-size: 14px;
+            line-height: 1.9;
+        }
+        .footer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 32px;
+            margin-bottom: 24px;
+            flex-wrap: wrap;
+        }
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.65);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        .footer-links a:hover {
+            color: var(--primary-light);
+        }
+        .footer-copyright {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 20px;
+            font-size: 13px;
+        }
+        /* ===== 响应式 ===== */
+        @media (max-width: 992px) {
+            .banner-inner {
+                flex-direction: column;
+                gap: 40px;
+                padding-top: 40px;
+                padding-bottom: 40px;
+            }
+            .banner {
+                height: auto;
+                min-height: 0;
+                padding: 40px 0;
+            }
+            .banner-right {
+                min-width: 0;
+                width: 100%;
+                max-width: 500px;
+            }
+            .advantage-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .video-grid,
+            .news-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .comment-wrapper {
+                flex-direction: column;
+                padding: 24px;
+            }
+            .comment-left {
+                flex: none;
+                width: 100%;
+            }
+            .nav-menu {
+                gap: 20px;
+            }
+        }
+        @media (max-width: 640px) {
+            .nav-menu {
+                display: none;
+            }
+            .banner h1 {
+                font-size: 30px;
+            }
+            .advantage-grid,
+            .video-grid,
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+            .section {
+                padding: 40px 16px;
+            }
+            .comment-wrapper {
+                padding: 16px;
+                border-radius: 16px;
+            }
+            .window-right {
+                display: none;
+            }
+            .window-body {
+                padding: 14px;
+            }
+            .window-middle {
+                padding: 0 10px;
+            }
+        }
+        /* ===== 加载动画 ===== */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <canvas id="particle-canvas"></canvas>
+    <!-- ===== 固定导航栏 ===== -->
+    <nav class="site-nav">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo">
+                <span class="nav-logo-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 4h16v12H8l-4 4V4z"/>
+                        <path d="M8 9h8M8 12h5"/>
+                    </svg>
+                </span>
+                <span class="nav-logo-text">乐神<span>漫画</span></span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#banner">首页</a></li>
+                <li><a href="#section-advantage">核心优势</a></li>
+                <li><a href="#section-video">精选视频</a></li>
+                <li><a href="#section-news">相关资讯</a></li>
+                <li><a href="#section-faq">常见问题</a></li>
+                <li><a href="#section-comment">评论留言</a></li>
+            </ul>
+        </div>
+    </nav>
+    <!-- ===== 首屏 Banner ===== -->
+    <header class="banner" id="banner">
+        <div class="banner-inner">
+            <div class="banner-left">
+                <div class="banner-tag">
+                    <span class="arrow-icon"></span> 热门漫画推荐
+                </div>
+                <h1>160mk2成色带图片<br>海量<span>漫画</span>免费看</h1>
+                <p class="banner-desc">
+                    精选日漫、国漫、韩漫佳作，高清原画阅读体验，更新快人一步，让你的追漫之旅从此畅通无阻。
+                </p>
+                <div class="banner-tags">
+                    <span>🔥 日漫更新</span>
+                    <span>📚 国漫连载</span>
+                    <span>🌟 韩漫同步</span>
+                    <span>💎 高清阅读</span>
+                </div>
+                <div class="banner-btns">
+                    <a href="#section-video" class="btn-primary">开始阅读</a>
+                    <a href="#section-advantage" class="btn-ghost">了解更多</a>
+                </div>
+            </div>
+            <div class="banner-right">
+                <div class="window">
+                    <div class="window-top">
+                        <span class="dot dot-1"></span>
+                        <span class="dot dot-2"></span>
+                        <span class="dot dot-3"></span>
+                        <span class="window-title">160mk2成色带图片 · 阅读中心</span>
+                    </div>
+                    <div class="window-body">
+                        <div class="window-side">
+                            <div class="app-icon">📖</div>
+                            <div class="app-name">160mk2成色带图片</div>
+                            <ul>
+                                <li>📚 今日更新 256</li>
+                                <li>🔥 热门榜 2301</li>
+                                <li>⭐ 收藏榜 1820</li>
+                                <li>🎯 推荐 99</li>
+                            </ul>
+                        </div>
+                        <div class="window-middle">
+                            <div class="gauge">
+                                <svg viewBox="0 0 120 120">
+                                    <circle class="gauge-circle-bg" cx="60" cy="60" r="50"/>
+                                    <circle class="gauge-circle-fill" cx="60" cy="60" r="50"/>
+                                </svg>
+                                <div class="gauge-text">82%</div>
+                            </div>
+                        </div>
+                        <div class="window-right">
+                            <ul class="data-list">
+                                <li><span>阅读时长</span><span class="val">28h</span></li>
+                                <li><span>已读漫画</span><span class="val">156</span></li>
+                                <li><span>追更数</span><span class="val">12</span></li>
+                                <li><span>收藏夹</span><span class="val">230</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- ===== 核心优势 ===== -->
+    <section id="section-advantage" class="fade-in">
+        <div class="section-head">
+            <h2>为什么选择160mk2成色带图片</h2>
+            <p class="subtitle">匠心打造你的专属漫画阅读时光</p>
+            <div class="section-divider"></div>
+        </div>
+        <div class="advantage-grid">
+            <div class="advantage-card">
+                <div class="advantage-icon">📚</div>
+                <h3>海量漫画资源</h3>
+                <p>收录数万部优质日漫、国漫、韩漫作品，覆盖全题材，总有一部戳中你。</p>
+            </div>
+            <div class="advantage-card">
+                <div class="advantage-icon">⚡</div>
+                <h3>实时更新推送</h3>
+                <p>连载漫画第一时间同步更新，智能推送提醒，追更不再错过任何一话。</p>
+            </div>
+            <div class="advantage-card">
+                <div class="advantage-icon">🖼️</div>
+                <h3>高清原画阅读</h3>
+                <p>支持多种阅读模式，清晰度和流畅度双重保障，给你沉浸式观看体验。</p>
+            </div>
+            <div class="advantage-card">
+                <div class="advantage-icon">🤖</div>
+                <h3>智能推荐引擎</h3>
+                <p>基于你的阅读偏好和习惯，AI精准推荐专属好漫，告别书荒焦虑。</p>
+            </div>
+            <div class="advantage-card">
+                <div class="advantage-icon">🔄</div>
+                <h3>全端同步阅读</h3>
+                <p>手机、平板、电脑多设备无缝同步，历史记录、收藏和书签云端漫游。</p>
+            </div>
+            <div class="advantage-card">
+                <div class="advantage-icon">💬</div>
+                <h3>社区互动交流</h3>
+                <p>读者评论弹幕功能，边看漫画边聊剧情，发现同好分享追漫乐趣。</p>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 精选视频 ===== -->
+    <section id="section-video" class="fade-in">
+        <div class="section-inner">
+            <div class="section-head">
+                <h2>精选<span style="color: var(--primary);">视频</span>推荐</h2>
+                <p class="subtitle">热门番剧 · 深度解析 · 名场面盘点</p>
+            </div>
+            <div class="video-grid">
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+                        <span class="video-cate">🔥 热播</span>
+                        <div class="play-btn"></div>
+                        <span class="video-duration">24:18</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">《进击的巨人》最终季深度解析</h3>
+                        <p class="video-desc">艾伦的抉择背后藏着怎样的真相？深度解析谏山创埋下的所有伏笔。</p>
+                        <div class="video-meta"><span>▶ 12.4万</span><span>👍 8900</span></div>
+                        <div class="video-tags"><span class="tag-video">解析</span><span class="tag">巨人</span><span class="tag">神作</span></div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+                        <span class="video-cate">⚡ 热门</span>
+                        <div class="play-btn"></div>
+                        <span class="video-duration">18:42</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">《海贼王》新世界战力排名</h3>
+                        <p class="video-desc">炽热打斗一网打尽！草帽一伙最新战力全剖析，五档路飞实力有多强？</p>
+                        <div class="video-meta"><span>▶ 18.7万</span><span>👍 1.2万</span></div>
+                        <div class="video-tags"><span class="tag-video">盘点</span><span class="tag">海贼王</span><span class="tag">热血</span></div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">
+                        <span class="video-cate">💥 燃向</span>
+                        <div class="play-btn"></div>
+                        <span class="video-duration">15:06</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">《咒术回战》涩谷事变精剪</h3>
+                        <p class="video-desc">一部看完肾上腺素飙升的燃向剪辑，五条悟VS漏瑚名场面看个爽。</p>
+                        <div class="video-meta"><span>▶ 9.8万</span><span>👍 7200</span></div>
+                        <div class="video-tags"><span class="tag-video">剪辑</span><span class="tag">咒术</span><span class="tag">战斗</span></div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #43e97b, #38f9d7);">
+                        <span class="video-cate">😄 搞笑</span>
+                        <div class="play-btn"></div>
+                        <span class="video-duration">11:52</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">《间谍过家家》全家爆笑合集</h3>
+                        <p class="video-desc">阿尼亚的表情包合集来了！黄昏和约尔的神操作大礼包，笑到停不下来。</p>
+                        <div class="video-meta"><span>▶ 21.3万</span><span>👍 1.5万</span></div>
+                        <div class="video-tags"><span class="tag-video">搞笑</span><span class="tag">阿尼亚</span><span class="tag">日常</span></div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #a18cd1, #fbc2eb);">
+                        <span class="video-cate">💎 治愈</span>
+                        <div class="play-btn"></div>
+                        <span class="video-duration">20:31</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">《葬送的芙莉莲》情感细节深度解读</h3>
+                        <p class="video-desc">勇者一行人的旅程究竟意味着什么？带你细数那些让人泪目的神级细节。</p>
+                        <div class="video-meta"><span>▶ 15.2万</span><span>👍 9800</span></div>
+                        <div class="video-tags"><span class="tag-video">解读</span><span class="tag">芙莉莲</span><span class="tag">治愈</span></div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #fa709a, #fee140);">
+                        <span class="video-cate">🎬 剧情</span>
+                        <div class="play-btn"></div>
+                        <span class="video-duration">22:07</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">《鬼灭之刃》全季高光时刻混剪</h3>
+                        <p class="video-desc">碳治郎的成长之路一键回顾，所有爆燃场景加上泪目瞬间珍藏版。</p>
+                        <div class="video-meta"><span>▶ 30.1万</span><span>👍 2.1万</span></div>
+                        <div class="video-tags"><span class="tag-video">混剪</span><span class="tag">鬼灭</span><span class="tag">高燃</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 相关资讯 ===== -->
+    <section id="section-news" class="fade-in">
+        <div class="section-inner">
+            <div class="section-head">
+                <h2>相关资讯</h2>
+                <p class="subtitle">漫画圈最新动态 · 行业深度观察</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="news-grid">
+                <div class="news-card">
+                    <div class="news-date">2026-02-18</div>
+                    <h3 class="news-title">2026年春季漫画新番前瞻，你期待哪一部？</h3>
+                    <p class="news-excerpt">多部重磅漫画改编动画将在春季开播，包含超人气续作和全新IP首秀，热门程度引发热议。</p>
+                    <a href="#" class="news-more">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <div class="news-date">2026-02-16</div>
+                    <h3 class="news-title">国漫崛起！盘点十部高口碑国产漫画</h3>
+                    <p class="news-excerpt">从画风到剧情全面在线，这些国漫佳作让无数读者大呼惊艳，绝对是下饭好搭档。</p>
+                    <a href="#" class="news-more">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <div class="news-date">2026-02-14</div>
+                    <h3 class="news-title">漫画改编动画的成功密码是什么？</h3>
+                    <p class="news-excerpt">从《进击的巨人》到《间谍过家家》，深入分析改编动画叫好又叫座的核心要素。</p>
+                    <a href="#" class="news-more">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <div class="news-date">2026-02-10</div>
+                    <h3 class="news-title">如何快速找到真正适合自己的漫画？</h3>
+                    <p class="news-excerpt">没有头绪的时候别乱翻榜单了，老漫迷教你用四个步骤精准找到属于你的宝藏作品。</p>
+                    <a href="#" class="news-more">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <div class="news-date">2026-02-08</div>
+                    <h3 class="news-title">十大经典日漫神作推荐：看过五部算我输</h3>
+                    <p class="news-excerpt">从《七龙珠》到《钢之炼金术师》，跨越几十年的神作震撼力，每一部都值得反复刷。</p>
+                    <a href="#" class="news-more">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <div class="news-date">2026-02-05</div>
+                    <h3 class="news-title">漫画阅读APP大横评：160mk2成色带图片排第几？</h3>
+                    <p class="news-excerpt">更新速度、画质、书库量、阅读体验全方位测评主流漫画平台，真实数据告诉你差距在哪。</p>
+                    <a href="#" class="news-more">查看详情 →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 常见问题 FAQ ===== -->
+    <section id="section-faq" class="fade-in">
+        <div class="section-inner">
+            <div class="section-head">
+                <h2>常见问题</h2>
+                <p class="subtitle">关于漫画圈你最好奇的几件事</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="faq-list">
+                <div class="faq-card active">
+                    <div class="faq-header">
+                        <i class="fa-solid fa-anchor"></i>
+                        <h3>《海贼王》中路飞的橡胶果实到底有什么独特之处？</h3>
+                        <span class="faq-toggle-icon">✚</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>橡胶果实看似是超人系恶魔果实，让路飞获得了全身橡胶化的能力。</p>
+                        <p>路飞将其开发出二档至五档多种战斗形态，每个形态都有鲜明特色。</p>
+                        <p>五档"尼卡形态"揭晓后，证明其真名为动物系人人果实幻兽种。</p>
+                        <p>觉醒后路飞能改变周围环境为橡胶，实现极富想象力的战斗方式。</p>
+                        <p>果实能力与红发香克斯当年的托付之约有着千丝万缕的联系。</p>
+                    </div>
+                </div>
+                <div class="faq-card">
+                    <div class="faq-header">
+                        <i class="fa-solid fa-dragon"></i>
+                        <h3>《进击的巨人》中艾伦为什么要发动地鸣？</h3>
+                        <span class="faq-toggle-icon">✚</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>艾伦通过进击巨人的能力看到了未来记忆，认为地鸣是保护同伴的唯一道路。</p>
+                        <p>他想彻底清除岛外威胁，确保帕拉迪岛获得真正的安全与自由。</p>
+                        <p>三笠在最终话的选择成为整个结局的关键转折点，打破因果循环。</p>
+                        <p>艾伦深爱着每一个同伴，却选择背负最沉重的罪孽独自前行。</p>
+                        <p>地鸣是谏山创从故事伊始就埋下的宿命悲剧，呼应"一万个血腥的终结"。</p>
+                    </div>
+                </div>
+                <div class="faq-card">
+                    <div class="faq-header">
+                        <i class="fa-solid fa-fire"></i>
+                        <h3>《鬼灭之刃》为什么能成为全球现象级作品？</h3>
+                        <span class="faq-toggle-icon">✚</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>飞碟社顶级的动画制作水准让战斗场景燃爆荧幕，视觉冲击力极强。</p>
+                        <p>炭治郎温柔而坚韧的性格让观众产生强烈的情感共鸣和代入感。</p>
+                        <p>王道热血路线配合亲情羁绊的普世主题，精准击中大众泪点。</p>
+                        <p>反派鬼舞辻无惨的神秘与压迫感为故事注入了持续的紧张氛围。</p>
+                        <p>简洁明快的呼吸法战斗体系降低了理解门槛，扩大了受众范围。</p>
+                    </div>
+                </div>
+                <div class="faq-card">
+                    <div class="faq-header">
+                        <i class="fa-solid fa-eye"></i>
+                        <h3>《咒术回战》中五条悟被封印到底有什么深意？</h3>
+                        <span class="faq-toggle-icon">✚</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>五条悟的实力过于强大，导致正邪战力失衡，封印是推动剧情的必要手段。</p>
+                        <p>涩谷事变中五条悟的封印成为整部漫画最大转折点，局势急转直下。</p>
+                        <p>封印为虎杖悠仁、伏黑惠等年轻角色创造了宝贵的成长空间和舞台。</p>
+                        <p>幕后黑手羂索为这一计划精心策划了数百年，展现了极深的心机。</p>
+                        <p>五条悟回归后将重新洗牌战力体系，为后续决战留下巨大悬念。</p>
+                    </div>
+                </div>
+                <div class="faq-card">
+                    <div class="faq-header">
+                        <i class="fa-solid fa-feather"></i>
+                        <h3>《葬送的芙莉莲》原著与改编动画有何显著差异？</h3>
+                        <span class="faq-toggle-icon">✚</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>动画在叙事节奏的控制上更加细腻平滑，情感爆发点设计更为精准。</p>
+                        <p>打斗场景得到了大幅扩展与强化，视觉表现力远超漫画原作。</p>
+                        <p>配乐和声优演绎为关键场景注入更强情绪感染力，升华原作氛围。</p>
+                        <p>动画删除或压缩了部分配角支线内容，使主线更紧凑聚焦。</p>
+                        <p>原作漫画中大量留白被动画用画面和音乐具象化，呈现不同美感。</p>
+                    </div>
+                </div>
+                <div class="faq-card">
+                    <div class="faq-header">
+                        <i class="fa-solid fa-heart"></i>
+                        <h3>为什么《间谍过家家》能吸引全年龄段观众？</h3>
+                        <span class="faq-toggle-icon">✚</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>家庭喜剧与间谍动作双线叙事兼顾轻松娱乐与紧张刺激，满足多元化需求。</p>
+                        <p>阿尼亚的可爱形象和表情包迅速破圈传播，成为最强的社交媒体流量。</p>
+                        <p>每一集围绕一个小事件展开，独立完整的情节非常适合碎片时间观看。</p>
+                        <p>隐藏身份与温馨家庭日常制造的巨大反差感，形成了独特的喜剧张力。</p>
+                        <p>邦德狗等配角的趣味设计进一步拓展了故事的幽默和治愈属性。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 评论留言 ===== -->
+    <section id="section-comment" class="fade-in">
+        <div class="section-inner">
+            <div class="section-head">
+                <h2>评论留言</h2>
+                <p class="subtitle">来自广大漫迷的真实声音</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="comment-wrapper">
+                <!-- 左侧：发布留言 -->
+                <div class="comment-left">
+                    <div class="comment-form-card">
+                        <input type="text" placeholder="你的昵称" maxlength="20">
+                        <textarea placeholder="写下你对本站剧集、功能的看法与建议..."></textarea>
+                        <button class="comment-submit">▲ 发布留言</button>
+                    </div>
+                </div>
+                <!-- 右侧：评论列表 -->
+                <div class="comment-right">
+                    <div class="comment-list">
+                        <!-- 评论条目：这里预置50条由后端动态渲染的示例，实际开发中请通过接口加载 -->
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">追漫少年小何</span>
+                                <span class="comment-time">2026-02-20 23:14</span>
+                            </div>
+                            <div class="comment-tag">🔥 热议</div>
+                            <div class="comment-content">160mk2成色带图片的更新速度真的绝了！昨晚刚看到日文原版情报，今天打开就有汉化了，必须赞一个！</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 328</span><span>💬 12</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">阿蕉的手账本</span>
+                                <span class="comment-time">2026-02-20 22:58</span>
+                            </div>
+                            <div class="comment-tag">📢 热门</div>
+                            <div class="comment-content">听说这部《星落凝成糖》的漫画版在站内上线了，画风超美，一眼就爱上了，推荐给姐妹们！</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 512</span><span>💬 23</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">咖啡配漫画</span>
+                                <span class="comment-time">2026-02-20 22:30</span>
+                            </div>
+                            <div class="comment-tag">💡 观点</div>
+                            <div class="comment-content">说实话这平台的阅读体验吊打很多大厂App，页面清爽没广告，追更体验太舒服了。</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 209</span><span>💬 8</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">熬夜冠军小李</span>
+                                <span class="comment-time">2026-02-20 21:45</span>
+                            </div>
+                            <div class="comment-tag">⚡ 精彩</div>
+                            <div class="comment-content">半夜三点还在追《海贼王》漫画，新版翻译比之前流畅太多了，汉化组加鸡腿！</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 167</span><span>💬 6</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">次元裂缝观察员</span>
+                                <span class="comment-time">2026-02-20 21:02</span>
+                            </div>
+                            <div class="comment-tag">💬 讨论</div>
+                            <div class="comment-content">有小伙伴一起追《咒术回战》吗？最近的进展太炸了，战力系统感觉要重新洗牌了！</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 245</span><span>💬 34</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">甜度爆表酱</span>
+                                <span class="comment-time">2026-02-20 20:18</span>
+                            </div>
+                            <div class="comment-tag">🌟 推荐</div>
+                            <div class="comment-content">160mk2成色带图片里的《樱兰高校男公关部》老番居然也有高清版了，我的青春回来了啊啊啊！</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 89</span><span>💬 5</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">漫游地球的momo</span>
+                                <span class="comment-time">2026-02-20 19:40</span>
+                            </div>
+                            <div class="comment-tag">💬 讨论</div>
+                            <div class="comment-content">感觉站里悬疑推理类的漫画资源越来越全了，求推荐最近更新的高质量推理漫画呀！</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 72</span><span>💬 9</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">退休老漫迷良叔</span>
+                                <span class="comment-time">2026-02-20 18:56</span>
+                            </div>
+                            <div class="comment-tag">📢 热门</div>
+                            <div class="comment-content">我女儿推荐我用的这个平台，看漫画确实方便，画质很清晰，字体大小也可以调整，对老花眼很友好。</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 133</span><span>💬 7</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">追番停不下来</｜｜DSML｜｜<span>
+                                <span class="comment-time">2026-02-20 18:02</span>
+                            </div>
+                            <div class="comment-tag">🔥 热议</div>
+                            <div class="comment-content">《葬送的芙莉莲》的弹幕氛围也太好了吧！大家都在认真讨论剧情细节，没有撕逼，太开心了。</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 411</span><span>💬 16</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">纸片人爱好者</span>
+                                <span class="comment-time">2026-02-20 17:22</span>
+                            </div>
+                            <div class="comment-tag">💡 观点</div>
+                            <div class="comment-content">希望多上一些欧美好漫画，比如《火之鸟》这类经典作品，真正好的漫画值得被更多人看到。</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 96</span><span>💬 4</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">星星泡饭</span>
+                                <span class="comment-time">2026-02-20 16:40</span>
+                            </div>
+                            <div class="comment-tag">😄 好评</div>
+                            <div class="comment-content">以前用其他App看漫画老是闪退，在160mk2成色带图片换了几百话都没崩溃，技术团队真的牛！</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 283</span><span>💬 10</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">绝不白嫖怪</span>
+                                <span class="comment-time">2026-02-20 15:35</span>
+                            </div>
+                            <div class="comment-tag">💬 讨论</div>
+                            <div class="comment-content">站内广告真是清爽，很多漫画App打开就弹全屏，这里几乎没有体验干扰，良心了。</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 345</span><span>💬 13</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">纸短情长</span>
+                                <span class="comment-time">2026-02-20 14:52</span>
+                            </div>
+                            <div class="comment-tag">⚡ 精彩</div>
+                            <div class="comment-content">刚刚看到《流浪地球》漫画版在站里上架了！原来是官方授权的，画质非常震撼，推荐去看！</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 178</span><span>💬 11</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">清梦星河</span>
+                                <span class="comment-time">2026-02-20 14:10</span>
+                            </div>
+                            <div class="comment-tag">📢 热门</div>
+                            <div class="comment-content">有没有人觉得App的深色模式做得特别棒？晚上在被窝里看漫画完全不刺眼，细节满分。</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 264</span><span>💬 15</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">阿宅日记</span>
+                                <span class="comment-time">2026-02-20 13:26</span>
+                            </div>
+                            <div class="comment-tag">💡 观点</div>
+                            <div class="comment-content">想提个小建议，能不能增加一个按作者浏览的功能？有时候就是喜欢某位画师的画风。</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 58</span><span>💬 3</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">河马不是马</span>
+                                <span class="comment-time">2026-02-20 12:44</span>
+                            </div>
+                            <div class="comment-tag">🔥 热议</div>
+                            <div class="comment-content">《鬼灭之刃》无限城篇的漫画情报看了吗？看完只想说，飞碟社快出动画吧，等不及了！！</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 382</span><span>💬 27</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">北冥有鱼</span>
+                                <span class="comment-time">2026-02-20 11:58</span>
+                            </div>
+                            <div class="comment-tag">😄 好评</div>
+                            <div class="comment-content">160mk2成色带图片的每日签到居然送会员天数，白嫖党的胜利！而且不是那种噱头，真的能积累。</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 429</span><span>💬 14</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">南巷清风</span>
+                                <span class="comment-time">2026-02-20 10:40</span>
+                            </div>
+                            <div class="comment-tag">💬 讨论</div>
+                            <div class="comment-content">大家觉得今年新番里哪部漫画最值得追？最近陷入追更疲惫期了，求点新刺激。</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 145</span><span>💬 19</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">漫客小刀</span>
+                                <span class="comment-time">2026-02-20 09:32</span>
+                            </div>
+                            <div class="comment-tag">🌟 推荐</div>
+                            <div class="comment-content">最近发现了一部冷门但超好看的《葬送的芙莉莲》同人，剧情太扎心了，推荐给你们！</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 88</span><span>💬 2</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">冰块布丁</span>
+                                <span class="comment-time">2026-02-20 08:20</span>
+                            </div>
+                            <div class="comment-tag">📢 热门</div>
+                            <div class="comment-content">小说改编的漫画你们一般看吗？我本来对改画风很抗拒，结果看了《庆余年》漫画版真香了！</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 226</span><span>💬 9</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">热心宅友</span>
+                                <span class="comment-time">2026-02-20 07:44</span>
+                            </div>
+                            <div class="comment-tag">⚡ 精彩</div>
+                            <div class="comment-content">刚才在160mk2成色带图片发现一部韩漫《今生也请多指教》，太虐了但停不下来，一口气看了80话。</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 158</span><span>💬 6</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">过期少年</span>
+                                <span class="comment-time">2026-02-20 06:30</span>
+                            </div>
+                            <div class="comment-tag">💡 观点</div>
+                            <div class="comment-content">平台能不能做一个书单分享功能？很想看看大家收藏夹里都有什么好作品！</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 37</span><span>💬 5</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">玲娜贝尔铁粉</span>
+                                <span class="comment-time">2026-02-19 23:50</span>
+                            </div>
+                            <div class="comment-tag">😄 好评</div>
+                            <div class="comment-content">因为《间谍过家家》来的，结果在160mk2成色带图片被打了其它各种好漫，这波安利我吃了！</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 312</span><span>💬 17</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">黑白灰的灰</span>
+                                <span class="comment-time">2026-02-19 22:15</span>
+                            </div>
+                            <div class="comment-tag">🔥 热议</div>
+                            <div class="comment-content">看《进击的巨人》最终话的时候真的泪崩了，三笠的抉择…不剧透了，但真的太震撼了！</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 537</span><span>💬 41</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">今天早睡了吗</span>
+                                <span class="comment-time">2026-02-19 21:08</span>
+                            </div>
+                            <div class="comment-tag">💬 讨论</div>
+                            <div class="comment-content">站内阅读记录同步功能很好用，公司电脑看一半，地铁手机接着看，无缝衔接就很舒服。</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 203</span><span>💬 8</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">异次元旅人</span>
+                                <span class="comment-time">2026-02-19 20:28</span>
+                            </div>
+                            <div class="comment-tag">🌟 推荐</div>
+                            <div class="comment-content">推荐一部宝藏漫画《蓝色时期》，关于美术生的成长故事，画风和分镜都超有代入感！</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 98</span><span>💬 4</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">好想摸鱼啊</span>
+                                <span class="comment-time">2026-02-19 19:37</span>
+                            </div>
+                            <div class="comment-tag">⚡ 精彩</div>
+                            <div class="comment-content">看漫画的时候偶尔会碰到翻译瑕疵，希望可以新增一个纠错反馈按钮，让读者一起帮忙改进。</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 44</span><span>💬 2</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">月光加冰</span>
+                                <span class="comment-time">2026-02-19 18:42</span>
+                            </div>
+                            <div class="comment-tag">📢 热门</div>
+                            <div class="comment-content">《坂本日常》的漫画真的好看啊，动作戏分镜太强了，强烈建议动画化！</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 275</span><span>💬 12</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">山谷里的人</span>
+                                <span class="comment-time">2026-02-19 17:22</span>
+                            </div>
+                            <div class="comment-tag">💡 观点</div>
+                            <div class="comment-content">如果页面能有个“顶部/底部”快速跳转按钮就更好了，漫画动辄几百话，还是要翻很久的。</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 36</span><span>💬 3</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">桃子汽水</span>
+                                <span class="comment-time">2026-02-19 16:33</span>
+                            </div>
+                            <div class="comment-tag">😄 好评</div>
+                            <div class="comment-content">收藏夹分类功能太好用了，我自己建了“韩漫”“烧脑”“治愈”三个清单，完全不会乱。</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 191</span><span>💬 6</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">在下深潜员</span>
+                                <span class="comment-time">2026-02-19 15:47</span>
+                            </div>
+                            <div class="comment-tag">💬 讨论</div>
+                            <div class="comment-content">一直很好奇《海贼王》最终章到底还有多少话完结，感觉尾田的坑还有好多没填完。</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 162</span><span>💬 25</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">栗子味面包</span>
+                                <span class="comment-time">2026-02-19 14:52</span>
+                            </div>
+                            <div class="comment-tag">🔥 热议</div>
+                            <div class="comment-content">平台的视频区质量很高啊，看到很多up主风格干货满满的解读，在这里蹲更新了。</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 233</span><span>💬 7</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">梅子酒微醺</span>
+                                <span class="comment-time">2026-02-19 13:38</span>
+                            </div>
+                            <div class="comment-tag">🌟 推荐</div>
+                            <div class="comment-content">发现一部《银魂》的高清版，这么多年过去再看依然笑出腹肌，经典永不过时啊！</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 144</span><span>💬 5</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">夜猫子俱乐部</span>
+                                <span class="comment-time">2026-02-19 12:26</span>
+                            </div>
+                            <div class="comment-tag">⚡ 精彩</div>
+                            <div class="comment-content">深夜打卡！刚看完《电锯人》最新话，心脏到现在还在狂跳，这漫画真的不能睡前看。</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 419</span><span>💬 22</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">像素记忆</span>
+                                <span class="comment-time">2026-02-19 11:05</span>
+                            </div>
+                            <div class="comment-tag">💡 观点</div>
+                            <div class="comment-content">希望站内能开设一个“漫画家入驻”板块，让更多原创作者能被读者看到，而不只是做搬运。</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 77</span><span>💬 6</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">小鹿不吃草</span>
+                                <span class="comment-time">2026-02-19 10:18</span>
+                            </div>
+                            <div class="comment-tag">😄 好评</div>
+                            <div class="comment-content">160mk2成色带图片的界面设计真的好看，看着就舒服，不像某些平台花里胡哨的，阅读区干净才是王道。</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 288</span><span>💬 9</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">半盏流年</span>
+                                <span class="comment-time">2026-02-19 09:32</span>
+                            </div>
+                            <div class="comment-tag">💬 讨论</div>
+                            <div class="comment-content">大家看漫画会开弹幕吗？我一般都会开，感觉有很多有趣的细节弹幕大神能发现。</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 64</span><span>💬 8</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">春风十里</span>
+                                <span class="comment-time">2026-02-19 08:22</span>
+                            </div>
+                            <div class="comment-tag">📢 热门</div>
+                            <div class="comment-content">一早起来看到《海贼王》漫画更新了，这就是幸福啊！乐神的推送真的很及时，赞啦！</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 351</span><span>💬 13</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">木子李</span>
+                                <span class="comment-time">2026-02-19 07:16</span>
+                            </div>
+                            <div class="comment-tag">⚡ 精彩</div>
+                            <div class="comment-content">《龙珠超》漫画最新卷看完了，宇宙生存篇的节奏比动画好太多了，还是漫画原作有味道。</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 147</span><span>💬 5</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick>西西弗斯的石头</span>
+                                <span class="comment-time">2026-02-19 06:08</span>
+                            </div>
+                            <div class="comment-tag">🌟 推荐</div>
+                            <div class="comment-content">强烈推荐《迷宫饭》，把美食和地牢冒险两个元素完美融合，脑洞大开世界观很细节！</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 216</span><span>💬 11</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick>海盐汽水不加冰</span>
+                                <span class="comment-time">2026-02-18 23:41</span>
+                            </div>
+                            <div class="comment-tag">💬 讨论</div>
+                            <div class="comment-content">你们最希望哪部漫画被动画化？我私心提名《電锯人》第2季，快出吧求求了！</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 301</span><span>💬 28</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">折耳根保护协会</span>
+                                <span class="comment-time">2026-02-18 22:50</span>
+                            </div>
+                            <div class="comment-tag">😄 好评</div>
+                            <div class="comment-content">页面加载速度很快，哪怕是几百M的高清漫画翻页也不卡，技术优化确实牛。</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 123</span><span>💬 4</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">爱喝奶茶的鹿</span>
+                                <span class="comment-time">2026-02-18 21:35</span>
+                            </div>
+                            <div class="comment-tag">🔥 热议</div>
+                            <div class="comment-content">看到站内的《咒术回战》漫画同步到最新话后就忍不住二刷了，真的喜欢这种群像戏。</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 172</span><span>💬 6</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">风居住的街道</span>
+                                <span class="comment-time">2026-02-18 20:26</span>
+                            </div>
+                            <div class="comment-tag">💡 观点</div>
+                            <div class="comment-content">建议增加一个“为译名纠错”的功能，有时候同一部漫画在不同渠道译名不一致比较头疼。</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 52</span><span>💬 3</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">一只小透明</span>
+                                <span class="comment-time">2026-02-18 19:12</span>
+                            </div>
+                            <div class="comment-tag">🌟 推荐</div>
+                            <div class="comment-content">谁还没看过《少年歌行》漫画版我都会伤心的好吗？画风超精美，剧情改编也很用心！</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 208</span><span>💬 9</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">普通市民小张</span>
+                                <span class="comment-time">2026-02-18 18:05</span>
+                            </div>
+                            <div class="comment-tag">⚡ 精彩</div>
+                            <div class="comment-content">《王者天下》漫画真的后劲十足，历史演义能画得这么热血，看了就停不下来。</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 96</span><span>💬 2</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">星河滚烫</span>
+                                <span class="comment-time">2026-02-18 17:38</span>
+                            </div>
+                            <div class="comment-tag">📢 热门</div>
+                            <div class="comment-content">最近被朋友安利来用160mk2成色带图片，一周下来体验非常好，已经安利给全宿舍了哈哈。</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 339</span><span>💬 12</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">乌龙茶几分甜</span>
+                                <span class="comment-time">2026-02-18 16:29</span>
+                            </div>
+                            <div class="comment-tag">💬 讨论</div>
+                            <div class="comment-content">有没有人觉得《怪兽8号》的剧情越来越有意思了？卡夫卡的人设好喜欢，站内更新也很快！</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 155</span><span>💬 7</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">林深时见鹿</span>
+                                <span class="comment-time">2026-02-18 15:14</span>
+                            </div>
+                            <div class="comment-tag">😄 好评</div>
+                            <div class="comment-content">卡了半年的会员居然在160mk2成色带图片上通过每日签到攒出来了！花钱是不可能的，哈哈！</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 476</span><span>💬 18</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">时间旅人</span>
+                                <span class="comment-time">2026-02-18 14:01</span>
+                            </div>
+                            <div class="comment-tag">💡 观点</div>
+                            <div class="comment-content">希望平台能引入更多漫画原作者的幕后访谈内容，让我这种看漫画的也能更了解制作背后的故事。</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 41</span><span>💬 2</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">猫猫头子</span>
+                                <span class="comment-time">2026-02-18 12:45</span>
+                            </div>
+                            <div class="comment-tag">🔥 热议</div>
+                            <div class="comment-content">《葬送的芙莉莲》漫画后面部分真的越来越好看了，从温情日常逐渐转向史诗感，太会写了。</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 268</span><span>💬 15</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">小新的小白</span>
+                                <span class="comment-time">2026-02-18 11:20</span>
+                            </div>
+                            <div class="comment-tag">🌟 推荐</div>
+                            <div class="comment-content">在160mk2成色带图片发现了一部《天启预报》的漫画，改编得意外地好，推荐去看！</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 84</span><span>💬 4</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">晚风轻拂</span>
+                                <span class="comment-time">2026-02-18 10:08</span>
+                            </div>
+                            <div class="comment-tag">⚡ 精彩</div>
+                            <div class="comment-content">看到很多漫画都标注了“官方正版”，支持正版从我做起，也请平台继续多多买好作品！</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 187</span><span>💬 5</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">不吃香菜</span>
+                                <span class="comment-time">2026-02-18 09:15</span>
+                            </div>
+                            <div class="comment-tag">💬 讨论</div>
+                            <div class="comment-content">请问大家有推荐的音乐题材漫画吗？像《蓝色时期》这种！最近迷上这种很燃的成长系题材了。</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 69</span><span>💬 6</span></div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-user">
+                                <span class="comment-avatar">漫</span>
+                                <span class="comment-nick">一蓑烟雨</span>
+                                <span class="comment-time">2026-02-18 08:00</span>
+                            </div>
+                            <div class="comment-tag">😄 好评</div>
+                            <div class="comment-content">平台对老漫画的修复也很用心，很多以前画质模糊的老经典现在看都很清晰，太感人了。</div>
+                            <div class="comment-actions"><span>↩ 回复</span><span>👍 296</span><span>💬 9</span></div>
+                        </div>
+                    </div>
+                    <div class="comment-tip">↓ 向下滑动查看更多留言</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 页脚 ===== -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-links">
+                <a href="#">关于我们</a>
+                <a href="#">联系方式</a>
+                <a href="#">用户协议</a>
+                <a href="#">隐私政策</a>
+                <a href="#">帮助中心</a>
+            </div>
+            <p class="footer-copyright">© 2026 160mk2成色带图片 版权所有 | 本站所有漫画资源均来自网络，若侵犯您的权益请联系我们删除。</p>
+        </div>
+    </footer>
+    <!-- ===== JSON-LD 结构化数据 ===== -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "FAQPage",
+                    "mainEntity": [
+                        {
+                            "@type": "Question",
+                            "name": "《海贼王》中路飞的橡胶果实到底有什么独特之处？",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "橡胶果实是超人系恶魔果实，路飞开发出二档至五档多种形态。五档尼卡形态揭示其为动物系人人果实幻兽种，觉醒后可改变环境为橡胶。"
+                            }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "《进击的巨人》中艾伦为什么要发动地鸣？",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "艾伦通过进击巨人的能力看到未来记忆，认为地鸣是保护同伴的唯一道路。三笠的选择成为结局关键，地鸣是谏山创埋下的宿命悲剧。"
+                            }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "《鬼灭之刃》为什么能成为全球现象级作品？",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "飞碟社顶级动画制作、炭治郎的温柔性格、王道路线与亲情羁绊主题、反派的压迫感、简洁的战斗体系共同造就了现象级成功。"
+                            }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "《咒术回战》中五条悟被封印到底有什么深意？",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "五条悟实力过强导致战力失衡，封印是剧情转折的必要手段，为年轻角色成长留出空间，也是羂索精心布局的阴谋。"
+                            }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "《葬送的芙莉莲》原著与改编动画有何显著差异？",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "动画节奏更细腻，打斗场景大幅扩展，BGM和声优强化情绪，删减部分支线，原作留白被具象化呈现。"
+                            }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "为什么《间谍过家家》能吸引全年龄段观众？",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "家庭喜剧与间谍动作双线叙事，阿尼亚的可爱形象破圈传播，独立小故事适合碎片观看，反差萌和配角设计极具趣味。"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@type": "VideoObject",
+                    "name": "160mk2成色带图片精选视频合集",
+                    "description": "热门漫画深度解析、名场面盘点、高燃混剪等精选视频内容。",
+                    "thumbnailUrl": "https://www.leshenmanhua.com/img/video-thumb.jpg",
+                    "uploadDate": "2026-02-20",
+                    "publisher": {
+                        "@type": "Organization",
+                        "name": "160mk2成色带图片"
+                    }
+                },
+                {
+                    "@type": "Article",
+                    "name": "160mk2成色带图片相关资讯",
+                    "description": "漫画圈最新动态、行业深度观察、漫画推荐榜单等资讯文章。",
+                    "author": {
+                        "@type": "Organization",
+                        "name": "160mk2成色带图片编辑部"
+                    },
+                    "datePublished": "2026-02-20",
+                    "publisher": {
+                        "@type": "Organization",
+                        "name": "160mk2成色带图片"
+                    }
+                }
+            ]
+        }
+    </script>
+    <!-- ===== 自定义 JavaScript ===== -->
+    <script>
+        // 粒子背景动画
+        (function() {
+            const canvas = document.getElementById('particle-canvas');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+            let W = canvas.width = window.innerWidth;
+            let H = canvas.height = window.innerHeight;
+            const particles = [];
+            const cnt = Math.min(Math.floor(W * H / 18000), 60);
+            for (let i = 0; i < cnt; i++) {
+                particles.push({
+                    x: Math.random() * W,
+                    y: Math.random() * H,
+                    r: Math.random() * 2 + 0.6,
+                    vx: (Math.random() - 0.5) * 0.4,
+                    vy: (Math.random() - 0.5) * 0.4,
+                    color: `rgba(${124 + Math.random() * 60}, ${92 + Math.random() * 80}, ${252 + Math.random() * 3}, ${0.2 + Math.random() * 0.3})`
+                });
+            }
+            function draw() {
+                ctx.clearRect(0, 0, W, H);
+                particles.forEach(p => {
+                    ctx.beginPath();
+                    ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+                    ctx.fillStyle = p.color;
+                    ctx.fill();
+                    p.x += p.vx;
+                    p.y += p.vy;
+                    if (p.x < 0 || p.x > W) p.vx *= -1;
+                    if (p.y < 0 || p.y > H) p.vy *= -1;
+                });
+                requestAnimationFrame(draw);
+            }
+            draw();
+            window.addEventListener('resize', function() {
+                W = canvas.width = window.innerWidth;
+                H = canvas.height = window.innerHeight;
+            });
+        })();
+        // 滚动淡入动画
+        document.addEventListener('DOMContentLoaded', function() {
+            const faders = document.querySelectorAll('.fade-in');
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+            faders.forEach(el => observer.observe(el));
+            // FAQ 手风琴
+            const faqCards = document.querySelectorAll('.faq-card');
+            faqCards.forEach((card, index) => {
+                const header = card.querySelector('.faq-header');
+                if (index === 0) card.classList.add('active');
+                header.addEventListener('click', function() {
+                    const isActive = card.classList.contains('active');
+                    faqCards.forEach(c => c.classList.remove('active'));
+                    if (!isActive) card.classList.add('active');
+                });
+            });
+            // 平滑滚动
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        window.scrollTo({
+                            top: target.getBoundingClientRect().top + window.pageYOffset - 70,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
